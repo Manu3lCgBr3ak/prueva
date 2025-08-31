@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <!-- SEO -->
+    <title>Arcadia Studio | Desarrollo Web y E-commerce</title>
+    <meta name="description" content="Arcadia | Desarrollo de páginas web y e-commerce con planes flexibles.">
+    <meta name="keywords" content="Arcadia, desarrollo web, ecommerce, páginas web, tiendas en línea">
+    <meta name="author" content="Arcadia Studio">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Arcadia Studio | Desarrollo Web">
+    <meta property="og:description" content="Creamos tu tienda en línea optimizada con planes flexibles.">
+    <meta property="og:image" content="/Arcadia_ico.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tudominio.com">
+
+    <!-- Tipografías optimizadas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/Arcadia_ico.png" id="favicon" />
+  </head>
+  
+  <body>
+    <div id="root"></div>
+
+    <!-- App React -->
+    <script type="module" src="/src/main.jsx" defer></script>
+
+    <!-- Favicon dinámico -->
+    <script>
+      (function () {
+        const favicon = document.getElementById('favicon');
+        if (!favicon) return;
+
+        const originalIcon = '/Arcadia_ico.png';
+        const hiddenIcon = '/Arcadia_ico_apagado.png';
+        const originalTitle = 'Arcadia Studio | Desarrollo Web';
+        const hiddenTitle = '¡ Vuelve con nosotros !';
+
+        function handleVisibilityChange() {
+          const isHidden = document.hidden;
+          favicon.href = isHidden ? hiddenIcon : originalIcon;
+          document.title = isHidden ? hiddenTitle : originalTitle;
+        }
+
+        document.addEventListener('visibilitychange', handleVisibilityChange);
+      })();
+    </script>
+  </body>
+</html>
